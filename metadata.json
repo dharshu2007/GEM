@@ -1,0 +1,6 @@
+{
+  "name": "Gem",
+  "description": "Unified AI command hub blending smart model routing, live Google Search technology briefings, interactive creation tools, and a built-in action runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
